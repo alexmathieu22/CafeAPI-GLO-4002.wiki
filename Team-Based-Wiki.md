@@ -27,5 +27,5 @@ Voici le wiki comportant les informations sur nos façons de procéder en tant q
 
 # Engineering
 
-* Architecture
+* [Architecture](https://github.com/GLO4002UL/projet2022-eq14/wiki/Architecture)
 * [Pratiques de tests](https://github.com/GLO4002UL/projet2022-eq14/wiki/Pratiques-de-tests)
