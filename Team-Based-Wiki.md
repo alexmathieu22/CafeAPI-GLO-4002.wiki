@@ -15,7 +15,7 @@ Voici le wiki comportant les informations sur nos façons de procéder en tant q
 
 * [Discord](https://github.com/GLO4002UL/projet2022-eq14/wiki/Discord)
 * [Miro](https://github.com/GLO4002UL/projet2022-eq14/wiki/Miro)
-* IntelliJ
+* [IntelliJ](https://github.com/GLO4002UL/projet2022-eq14/wiki/IntelliJ)
 * [GitHub](https://github.com/GLO4002UL/projet2022-eq14/wiki/GitHub)
 * [Diagrams.net](https://github.com/GLO4002UL/projet2022-eq14/wiki/Diagrams.net)
 
