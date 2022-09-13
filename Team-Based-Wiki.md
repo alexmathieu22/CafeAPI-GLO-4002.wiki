@@ -1,0 +1,31 @@
+# Introduction
+
+Voici le wiki comportant les informations sur nos façons de procéder en tant qu'équipe autant au niveau technique qu'au niveau des processus. Ce wiki peut être modifié au courant de la session et tout changement doit être signalé à l'équipe sur le Discord afin que tous soient mis à jour des dernières pratiques.
+
+# Culture
+
+* Contrat d'équipe
+
+# Communication
+
+* Asynchrone d'abord
+* Rencontres d'équipes
+
+# Outils
+
+* Discord
+* Miro
+* IntelliJ
+* GitHub
+* Diagrams.net
+
+
+# Processus
+
+* Workflow
+* Conventions Git
+
+# Engineering
+
+* Architecture
+* Pratiques de tests
