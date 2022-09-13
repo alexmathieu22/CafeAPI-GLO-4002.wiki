@@ -1,8 +1,10 @@
-### L'équipe utilise Discord comme principal moyen de communication et de rencontres par appels vidéo.
+L'équipe utilise Discord comme principal moyen de communication et de rencontres par appels vidéo.
 
+# Lien
 Le serveur de l'équipe est accessible [ici](https://discord.gg/DqfBqEyy).
 
-### Le serveur est divisé en différentes sections, en voici quelques unes :
+# Sections
+Le serveur est divisé en différentes sections, en voici quelques unes :
 
 - général (discussion)
 - annonces (annonces importantes, ex : "On a remis la MEP1 !")
