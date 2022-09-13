@@ -9,7 +9,7 @@ Voici le wiki comportant les informations sur nos façons de procéder en tant q
 # Communication
 
 * [Asynchrone d'abord](https://github.com/GLO4002UL/projet2022-eq14/wiki/Asynchrone-d'abord)
-* Rencontres d'équipes
+* [Rencontres d'équipes](https://github.com/GLO4002UL/projet2022-eq14/wiki/Rencontres-d'%C3%A9quipes)
 
 # Outils
 
