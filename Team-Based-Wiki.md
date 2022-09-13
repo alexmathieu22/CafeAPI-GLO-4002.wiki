@@ -13,7 +13,7 @@ Voici le wiki comportant les informations sur nos façons de procéder en tant q
 
 # Outils
 
-* Discord
+* [Discord](https://github.com/GLO4002UL/projet2022-eq14/wiki/Discord)
 * Miro
 * IntelliJ
 * GitHub
