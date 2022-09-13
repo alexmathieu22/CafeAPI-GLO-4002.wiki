@@ -1,0 +1,1 @@
+Puisque nous sommes une grosse équipe de 9 étudiants, il est très important de bien suivre l'évolution du projet au cours de la session. Ainsi, il est primordial d'avoir des réunions d'équipe à chaque semaine pour ne pas prendre de retard et savoir exactement se que chaque personne fait. 
