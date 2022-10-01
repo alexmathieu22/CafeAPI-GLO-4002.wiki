@@ -29,3 +29,7 @@ Voici le wiki comportant les informations sur nos façons de procéder en tant q
 
 * [Architecture](https://github.com/GLO4002UL/projet2022-eq14/wiki/Architecture)
 * [Pratiques de tests](https://github.com/GLO4002UL/projet2022-eq14/wiki/Pratiques-de-tests)
+
+# Site du projet
+
+* [Site du projet](https://projet2022.qualitelogicielle.ca/)
